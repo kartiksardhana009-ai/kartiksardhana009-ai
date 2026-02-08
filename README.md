@@ -1,16 +1,58 @@
-## Hi there 👋
+# 👋 Hi, I'm Kartik Sardana
 
-<!--
-**kartiksardhana009-ai/kartiksardhana009-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student | 📊 Aspiring Data Analyst | 🧑‍💻 Python Learner
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 Currently pursuing B.Tech in Computer Science Engineering
+- 📈 Interested in Data Analysis & Machine Learning
+- 💻 Learning Python, Pandas, NumPy, SQL, and Power BI
+- 🌱 Always improving my technical & communication skills
+
+---
+
+## 🛠️ Skills
+
+- Programming: Python
+- Data Analysis: Pandas, NumPy, Matplotlib, Seaborn
+- Database: SQL
+- Tools: Jupyter Notebook, GitHub, Power BI (Beginner)
+
+---
+
+## 📂 Projects
+
+### 📌 Laptop Price Analysis
+🔗 https://github.com/kartiksardhana009-ai/Laptop-Price-Analysis  
+✔ Exploratory Data Analysis  
+✔ Data Cleaning  
+✔ Visualization  
+✔ Insights Generation
+
+### 📌 Customer Segmentation Project (Ongoing)
+🔗 Coming Soon  
+✔ K-Means Clustering  
+✔ Customer Behavior Analysis  
+✔ Visualization
+
+---
+
+## 📈 What I'm Currently Learning
+
+- Advanced Python
+- Machine Learning Basics
+- Data Visualization
+- Interview Preparation
+
+---
+
+## 📫 Contact Me
+
+- 📧 Email: kartiksardhana009@gmail.com  
+- 💼 GitHub: https://github.com/kartiksardhana009-ai
+
+---
+
+⭐ Feel free to check my projects and connect with me!
